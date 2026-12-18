@@ -1,0 +1,39 @@
+{
+  "static": {
+    "n": 36,
+    "finger_cases": 180,
+    "no_contact_N": 0.0,
+    "worst": {
+      "origin_m": 6.938893903907228e-18,
+      "frame": 4.440892098500626e-16,
+      "orthogonality": 8.881784197001252e-16,
+      "determinant_error": 1.1102230246251565e-15,
+      "cell_N": 2.293304435241339e-15,
+      "sensor_N": 1.056932319443149e-13,
+      "world_N": 4.900524430695441e-13,
+      "pad_moment_Nm": 1.880440247958859e-15,
+      "reaction_N": 1.3677947663381929e-12,
+      "reaction_moment_Nm": 4.335420911161236e-14
+    },
+    "passed": true
+  },
+  "points": {
+    "n": 300,
+    "max_err_N": 1.968911145233676e-16,
+    "max_off_target_N": 0.0,
+    "correct": 300,
+    "passed": true
+  },
+  "rotation": {
+    "substeps": 480,
+    "windows": 10,
+    "local_err_N": 2.922107000813412e-13,
+    "worst": {
+      "shear_rate_N_s": 7.603193200707797e-14,
+      "world_err_N": 2.3284000023903545e-13,
+      "last_only_err_N": 0.472487501803179,
+      "V15_float32_err_N": 2.3469939382421547e-07
+    },
+    "passed": true
+  }
+}

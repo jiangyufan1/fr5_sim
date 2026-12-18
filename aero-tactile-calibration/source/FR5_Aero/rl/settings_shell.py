@@ -1,0 +1,4 @@
+SUB = 4
+K_SCALE = 1.0
+C_SCALE = 1.0
+FORCE = 3.26

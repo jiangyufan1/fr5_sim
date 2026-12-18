@@ -1,0 +1,11 @@
+/refit-phase*/
+/logs/
+/train/
+/dev/
+/aggregate/
+/test/
+/stress/
+/mj/raw/
+/mj/sanity/
+/mj/sanity_review/
+/ckpt/p?_epoch*.pt

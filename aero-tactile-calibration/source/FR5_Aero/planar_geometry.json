@@ -1,0 +1,119 @@
+{
+  "source": "fr5_aero.usd",
+  "source_sha256": "6625c2d0a016ef6370a74575566ed4348fd2db3f587995aa28b483dbc8b4fe89",
+  "asset": "fr5_aero_planar.usd",
+  "asset_sha256": "b0f6504f541055be40ee3bc237f39ac3d2d64e42415fd8aae4a0a860559ac2e8",
+  "changed_per_sensor": [
+    "points",
+    "faceVertexCounts",
+    "faceVertexIndices",
+    "extent"
+  ],
+  "all_other_properties_unchanged": true,
+  "frame": "distal link",
+  "outward_normal": [
+    0,
+    -1,
+    0
+  ],
+  "rows_z": 10,
+  "cols_x": 6,
+  "bound": "Static projection along local -Y against the same link's pad and surface only. No inference about side, oblique, or moving contact.",
+  "fingers": {
+    "index": {
+      "front_y_mm": -13.000000268220901,
+      "back_y_mm": -9.600000455975533,
+      "center_z_mm": 13.999999966472387,
+      "width_mm": 12.000000104308128,
+      "length_mm": 18.000000156462193,
+      "thickness_mm": 3.399999812245369,
+      "pitch_xz_mm": [
+        2.000000017384688,
+        1.8000000156462193
+      ],
+      "face_area_mm2": 216.00000375509265,
+      "original_sensor_front_y_mm": -13.000000268220901,
+      "other_front_y_mm": {
+        "surface": -9.992018342018127,
+        "pad": -9.943961165845394
+      },
+      "guaranteed_lead_mm": 3.007981926202774
+    },
+    "middle": {
+      "front_y_mm": -13.000000268220901,
+      "back_y_mm": -9.600000455975533,
+      "center_z_mm": 13.999999966472387,
+      "width_mm": 12.000000104308128,
+      "length_mm": 18.000000156462193,
+      "thickness_mm": 3.399999812245369,
+      "pitch_xz_mm": [
+        2.000000017384688,
+        1.8000000156462193
+      ],
+      "face_area_mm2": 216.00000375509265,
+      "original_sensor_front_y_mm": -13.000000268220901,
+      "other_front_y_mm": {
+        "surface": -9.992019273340702,
+        "pad": -9.943977929651737
+      },
+      "guaranteed_lead_mm": 3.0079809948801994
+    },
+    "ring": {
+      "front_y_mm": -13.000000268220901,
+      "back_y_mm": -9.600000455975533,
+      "center_z_mm": 13.999999966472387,
+      "width_mm": 12.000000104308128,
+      "length_mm": 18.000000156462193,
+      "thickness_mm": 3.399999812245369,
+      "pitch_xz_mm": [
+        2.000000017384688,
+        1.8000000156462193
+      ],
+      "face_area_mm2": 216.00000375509265,
+      "original_sensor_front_y_mm": -13.000000268220901,
+      "other_front_y_mm": {
+        "surface": -9.992018342018127,
+        "pad": -9.943961165845394
+      },
+      "guaranteed_lead_mm": 3.007981926202774
+    },
+    "pinky": {
+      "front_y_mm": -13.000000268220901,
+      "back_y_mm": -9.600000455975533,
+      "center_z_mm": 13.999999966472387,
+      "width_mm": 12.000000104308128,
+      "length_mm": 18.000000156462193,
+      "thickness_mm": 3.399999812245369,
+      "pitch_xz_mm": [
+        2.000000017384688,
+        1.8000000156462193
+      ],
+      "face_area_mm2": 216.00000375509265,
+      "original_sensor_front_y_mm": -13.000000268220901,
+      "other_front_y_mm": {
+        "surface": -9.992019273340702,
+        "pad": -9.9439462646842
+      },
+      "guaranteed_lead_mm": 3.0079809948801994
+    },
+    "thumb": {
+      "front_y_mm": -19.500000402331352,
+      "back_y_mm": -15.49999974668026,
+      "center_z_mm": 15.000000363215804,
+      "width_mm": 16.00000075995922,
+      "length_mm": 22.000000346451998,
+      "thickness_mm": 4.0000006556510925,
+      "pitch_xz_mm": [
+        2.6666667933265367,
+        2.2000000346451998
+      ],
+      "face_area_mm2": 352.0000222623351,
+      "original_sensor_front_y_mm": -19.500000402331352,
+      "other_front_y_mm": {
+        "surface": -13.378802686929703,
+        "pad": -16.21861569583416
+      },
+      "guaranteed_lead_mm": 3.2813847064971924
+    }
+  }
+}

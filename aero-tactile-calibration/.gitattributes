@@ -1,0 +1,2 @@
+# Preserve recorded bytes on checkout, including CSV line endings.
+* -text

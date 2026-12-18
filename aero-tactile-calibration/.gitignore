@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.so
+*.tmp
+*.log
+.env
+.venv/
+.DS_Store
+/v16a/isaac/raw/
+/v16a/mj/raw/
+/v16a/contact/replay/
+/v16a/logs/

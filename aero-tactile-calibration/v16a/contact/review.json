@@ -1,0 +1,10 @@
+{
+  "rows": 48,
+  "arrays_checked": true,
+  "poses": 163200,
+  "frame64": 4.996003610813204e-16,
+  "frame32": 1.174084742761039e-07,
+  "max_pad_error_N": 9.497078033382194e-07,
+  "max_reaction_error_N": 1.1793797245935732e-06,
+  "max_archive_quant_N": 8.016256959470335e-08
+}

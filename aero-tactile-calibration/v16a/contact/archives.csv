@@ -1,0 +1,5 @@
+kind,path,sha256,n,raw32_N,force_N,moment_Nm,diag_equal,slide_steps,stick_only_steps
+round,01_round.npz,f1e3a8acd414d33cad365b8def8da7104926b0591a8d76cf2e39441456b429a1,8160,0.0,0.0,0.0,True,6901,643
+box,02_box.npz,57ad37961e54c4dc67902382613d20ca88ba1043a25f1ba0e79cee77c11f498b,8160,0.0,0.0,0.0,True,7055,529
+hex,03_hex.npz,2881f85dfb40628ad12fd05260a64c9c17f78ffeee8d4062f6011bdf22afdaf1,8160,0.0,0.0,0.0,True,6903,669
+cup,04_cup.npz,ec9e00543a139972bd6f6596977f5fae78d0a766e745bd002727be0957bde1f6,8160,0.0,0.0,0.0,True,6417,1128

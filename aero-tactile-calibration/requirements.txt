@@ -1,0 +1,4 @@
+# Python 3.11, offline inference. For CUDA training, select the matching PyTorch build.
+numpy==1.26.0
+scipy==1.15.3
+torch==2.7.0

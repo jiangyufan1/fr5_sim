@@ -1,0 +1,10 @@
+{
+ "seed": 161217, "epochs_per_phase":128, "save_every":8, "batch_episodes":8,
+ "optimizer":"AdamW", "weight_decay":0.0001, "max_grad_norm":1.0,
+ "phase1_lr":0.003, "phase2_lr":0.001,
+ "training":"full episode supervised sequence regression with one on-policy dataset aggregation round",
+ "loss":"MSE(all 7) + 1.0 MSE(common) + 0.5 MSE(abduction), valid steps only",
+ "selection":"each phase: smallest held-out aggregate RMSE objective at saved positive epoch, then earlier epoch. Final phase has no access to test or stress.",
+ "request_range":[-0.5,0.5], "zero_anchor":true, "normalization":"fixed, see net.py",
+ "clock_Hz":40, "motor_Hz":480, "physics_Hz":1920
+}

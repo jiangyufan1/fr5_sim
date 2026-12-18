@@ -1,0 +1,9 @@
+i,shape,g,mode,pass_replay,exact,G_max_N,shear_max_N,position_mm,action_equal,targets_equal,contact_equal,prefix_equal,state_equal,history_equal,taxel_max_N
+1,round,37.0,repeat,True,True,0.0,0.0,0.0,True,True,True,True,True,True,0.0
+2,box,41.0,repeat,True,True,0.0,0.0,0.0,True,True,True,True,True,True,0.0
+3,hex,44.0,repeat,True,True,0.0,0.0,0.0,True,True,True,True,True,True,0.0
+4,cup,16.0,repeat,True,True,0.0,0.0,0.0,True,True,True,True,True,True,0.0
+5,round,67.0,repeat,True,True,0.0,0.0,0.0,True,True,True,True,True,True,0.0
+6,box,70.0,repeat,True,True,0.0,0.0,0.0,True,True,True,True,True,True,0.0
+7,hex,64.0,repeat,True,True,0.0,0.0,0.0,True,True,True,True,True,True,0.0
+8,cup,56.0,repeat,True,True,0.0,0.0,0.0,True,True,True,True,True,True,0.0

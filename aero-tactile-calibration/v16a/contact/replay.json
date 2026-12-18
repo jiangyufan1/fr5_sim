@@ -1,0 +1,31 @@
+{
+  "reference_steps": 32640,
+  "archival_match": true,
+  "full": {
+    "n": 16,
+    "identical": 16,
+    "min_peak_N": 0.0,
+    "median_peak_N": 0.0,
+    "max_peak_N": 0.0,
+    "min_end_N": 0.0,
+    "max_end_N": 0.0
+  },
+  "clear_history": {
+    "n": 16,
+    "identical": 0,
+    "min_peak_N": 0.3091831793554155,
+    "median_peak_N": 0.44878474239741617,
+    "max_peak_N": 0.76413923101642,
+    "min_end_N": 0.274246209504363,
+    "max_end_N": 0.688116672849793
+  },
+  "clear_tick": {
+    "n": 16,
+    "identical": 0,
+    "min_peak_N": 0.3091831793554155,
+    "median_peak_N": 0.44878474239741617,
+    "max_peak_N": 0.76413923101642,
+    "min_end_N": 0.274246209504363,
+    "max_end_N": 0.688116672849793
+  }
+}

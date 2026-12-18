@@ -1,0 +1,17 @@
+i,shape,g,mode,pass_replay,physical_prefix,state,history,rng_fingerprint,action,target,arm,contact,G_max_N,G_25ms_avg_max_N,first_over_005_ms,G_rms_N,G_first_N,G_last100_N,shear_max_N,position_mm,angle_deg,first_tip_um,first_com_um,first_obj_um,taxel_max_N,joint_max_rad,exact_trace
+1,round,35.0,repeat,True,True,True,True,True,True,True,True,True,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True
+1,round,35.0,restore,False,True,True,True,True,True,True,True,True,0.008443547905752524,0.00036891787753294547,108.85416666666667,0.0012641960352127689,0.0,8.540488292675674e-05,0.0023144776754788895,0.0010679050319595262,0.0006349153429994037,0.003725290298461914,0.008330002343281321,0.0,0.0004348457,1.7881393e-06,False
+2,box,35.0,repeat,True,True,True,True,True,True,True,True,True,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True
+2,box,35.0,restore,False,True,True,True,True,True,True,True,True,0.006994364259918395,0.0006727050540314786,166.66666666666669,0.0012718379859657867,0.0,5.82797657977252e-05,0.0027894756701965606,0.0015266238051481196,0.001183382218585031,0.0,0.0,0.0,0.00044606626,1.5348196e-06,False
+3,hex,35.0,repeat,True,True,True,True,True,True,True,True,True,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True
+3,hex,35.0,restore,True,True,True,True,True,True,True,True,True,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.820766e-11,False
+4,cup,12.0,repeat,True,True,True,True,True,True,True,True,True,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True
+4,cup,12.0,restore,True,True,True,True,True,True,True,True,True,4.809426275231843e-06,2.2912723346424357e-07,,3.079975682933523e-07,0.0,5.728180837993868e-08,7.829340787731616e-06,0.0,4.875014564478882e-06,0.0,0.0,0.0,1.15484e-06,1.7462298e-10,False
+5,round,60.0,repeat,True,True,True,True,True,True,True,True,True,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True
+5,round,60.0,restore,True,True,True,True,True,True,True,True,True,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.820766e-11,False
+6,box,60.0,repeat,True,True,True,True,True,True,True,True,True,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True
+6,box,60.0,restore,False,True,True,True,True,True,True,True,True,0.008912958823493522,0.00041616033824140586,357.8125,0.0009593173529433822,0.0,9.97454366618115e-05,0.0032713447267221185,0.0015370603750023398,0.000768554797910851,0.0,0.0,0.0,0.0005119443,3.0994415e-06,False
+7,hex,60.0,repeat,True,True,True,True,True,True,True,True,True,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True
+7,hex,60.0,restore,False,True,True,True,True,True,True,True,True,0.007917040528933716,0.0003137965234824569,291.6666666666667,0.0009067083574563452,0.0,1.5311235055317136e-05,0.002498679668914043,0.001018524616398517,0.0006592317932644035,0.0,0.008330002343281321,0.0,0.0004376024,1.3113022e-06,False
+8,cup,50.0,repeat,True,True,True,True,True,True,True,True,True,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True
+8,cup,50.0,restore,True,True,True,True,True,True,True,True,True,6.713371703215287e-06,3.453114025414594e-07,,8.815286182547364e-07,0.0,1.1434000050010902e-07,1.5409084480007243e-05,0.0,1.4522808123755059e-05,0.0,0.0,0.0,2.257526e-06,3.7252903e-09,False

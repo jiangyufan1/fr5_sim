@@ -1,0 +1,8 @@
+{
+  "n": 1000,
+  "seed": 42,
+  "grid_intervals": 128,
+  "max_cable_length_error_m": 2.7380223159567674e-07,
+  "max_jacobian_error_m_per_rad": 2.440067013026806e-05,
+  "mean_max_cable_length_error_m": 1.4132257926171426e-07
+}

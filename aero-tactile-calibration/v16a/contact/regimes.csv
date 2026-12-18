@@ -1,0 +1,7 @@
+regime,mode,peak_N,end_N,substeps_over_1e_minus_9_N
+stick,full,0.0,0.0,0
+stick,clear_history,0.26399999999999835,0.26399999999999835,96
+stick,clear_tick,0.26399999999999835,0.26399999999999835,96
+slide,full,0.0,0.0,0
+slide,clear_history,0.6740800000000264,0.0,4
+slide,clear_tick,0.6740800000000264,0.0,4

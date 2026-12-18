@@ -1,0 +1,7 @@
+{
+  "isaac_records": 72,
+  "max_grip_recompute_N": 2.6223601068409153e-09,
+  "max_paired_recompute_N": 3.7135190034121024e-08,
+  "min_finger_N": 0.32349470634767385,
+  "mujoco_verified": 193
+}
